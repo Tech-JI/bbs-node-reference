@@ -22,7 +22,9 @@ npm install
 npm run build
 ```
 
-The package build compiles only the library entry point and its transitive dependencies to `js/src`, including CommonJS JavaScript and TypeScript declarations. The demo and tests remain available through their existing commands, while test fixture downloading is limited to test execution.
+The package build compiles `bbs`, `utils`, `math`, and `ciphersuite` to `js/src` as CommonJS JavaScript, TypeScript declarations, and source maps. The demo and tests remain available through their existing commands, while test fixture downloading is limited to test execution.
+
+Run `npm run test:pack` to pack the library, install the tarball in a temporary consumer, and verify its files and entry point. Add `-- --git` to also test an install from the current Git commit (uncommitted changes are not included in that install). On npm 12 or later, run the Git check as `npm_config_allow_git=root npm run test:pack -- --git` to explicitly allow direct Git dependencies.
 
 This packaging fork preserves the upstream implementation at commit `e43cce1d7c3174889dde33df9a1d2a6ba135bb52e` and exposes `BBS` as the package entry point for CommonJS and native ESM consumers.
 

@@ -4,11 +4,16 @@
     "rootDir": ".",
     "outDir": "js",
     "declaration": true,
-    "sourceMap": true
+    "sourceMap": true,
+    "noEmitOnError": true
   },
-  "include": [
-    "src/bbs.ts"
+  "files": [
+    "src/bbs.ts",
+    "src/utils.ts",
+    "src/math.ts",
+    "src/ciphersuite.ts"
   ],
+  "include": [],
   "exclude": [
     "node_modules",
     "tests",
