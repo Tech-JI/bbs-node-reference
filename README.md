@@ -22,6 +22,10 @@ npm install
 npm run build
 ```
 
+The package build compiles only the library entry point and its transitive dependencies to `js/src`, including CommonJS JavaScript and TypeScript declarations. The demo and tests remain available through their existing commands, while test fixture downloading is limited to test execution.
+
+This packaging fork preserves the upstream implementation at commit `e43cce1d7c3174889dde33df9a1d2a6ba135bb52e` and exposes `BBS` as the package entry point for CommonJS and native ESM consumers.
+
 3. Optionally, run the unit tests
 
 ```
